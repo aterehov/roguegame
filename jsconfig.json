@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "ES5",
+    "allowJs": true
+  },
+  "typeAcquisition": {
+    "enable": true,
+    "include": ["jquery"]
+  },
+  "include": ["./**/*.js"],
+  "exclude": ["node_modules", "**/node_modules/*", "shared/3rdparty/**/*"]
+}
